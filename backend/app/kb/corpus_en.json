@@ -1,0 +1,202 @@
+[
+  {
+    "doc_id": "DOC-MOT-OD-01",
+    "clause": "MOT-OD-01",
+    "title": "Motor Own-Damage Coverage",
+    "category": "motor_policy",
+    "source_language": "en",
+    "text": "Section 1 (Own Damage) covers accidental external damage to the insured vehicle caused by road collision, overturning, fire, explosion, lightning, flood, inundation, storm, or malicious act. Maximum insurer liability is the Insured Declared Value (IDV). Standard schedule depreciation applies to rubber, nylon, plastic, glass, and metal parts unless Zero Depreciation cover is opted."
+  },
+  {
+    "doc_id": "DOC-MOT-TP-01",
+    "clause": "MOT-TP-01",
+    "title": "Motor Third-Party Liability",
+    "category": "motor_policy",
+    "source_language": "en",
+    "text": "Section 2 (Third-Party Liability) is mandatory under the Motor Vehicles Act. It covers legal liability for third-party death or bodily injury without monetary cap, and third-party property damage up to INR 7,50,000 per incident. Personal Accident cover for the owner-driver is INR 15,00,000."
+  },
+  {
+    "doc_id": "DOC-MOT-ADD-01",
+    "clause": "MOT-ADD-01",
+    "title": "Zero Depreciation (Bumper-to-Bumper) Add-on",
+    "category": "motor_addons",
+    "source_language": "en",
+    "text": "With the Zero Depreciation add-on, depreciation deduction on plastic, rubber, nylon, fibre-glass, and metal components is waived at claim settlement. Valid for private cars and two-wheelers up to 5 years of age, capped at 2 zero-dep claims per policy year. Consumables such as engine oil, coolant, nuts, and bolts require a separate Consumables Cover add-on."
+  },
+  {
+    "doc_id": "DOC-MOT-ADD-02",
+    "clause": "MOT-ADD-02",
+    "title": "Engine Protection & Hydrostatic Lock Add-on",
+    "category": "motor_addons",
+    "source_language": "en",
+    "text": "Engine Protection add-on covers consequential damage to internal engine parts, connecting rods, pistons, crankshaft, and gearbox caused by water ingression (hydrostatic lock during monsoon waterlogging or flooded underpasses) and oil or coolant leakage after impact. Key condition: the driver must not repeatedly crank or drive the flooded vehicle after water entry; damage must be reported within 24 hours."
+  },
+  {
+    "doc_id": "DOC-MOT-EXCL-01",
+    "clause": "MOT-EXCL-01",
+    "title": "Motor Policy General Exclusions",
+    "category": "exclusions",
+    "source_language": "en",
+    "text": "General exclusions under Motor Comprehensive policies: (1) Driving under the influence of alcohol or intoxicating liquor/drugs. (2) Driving without an effective and valid Driving Licence. (3) Consequential loss or mechanical/electrical breakdown not covered by an active add-on. (4) Commercial hire or reward use on a private car policy. (5) Accidents occurring while the policy is lapsed."
+  },
+  {
+    "doc_id": "DOC-MOT-SURV-01",
+    "clause": "MOT-SURV-01",
+    "title": "Motor Surveyor SLA & Inspection Rules",
+    "category": "claim_sop",
+    "source_language": "en",
+    "text": "Surveyor assignment SLA is 24 hours in metro cities and 48 hours in Tier-2 and Tier-3 cities including Ahmedabad, Surat, Rajkot, Vadodara, Pune, and Jaipur. Spot or workshop photographs must be captured before dismantling parts. Customers may pick morning (09:30-11:30), afternoon (12:00-14:00), or late afternoon (15:00-17:00) slots; rescheduling requires 4 hours prior notice."
+  },
+  {
+    "doc_id": "DOC-HLT-CASH-01",
+    "clause": "HLT-CASH-01",
+    "title": "Health Cashless Hospitalisation SOP",
+    "category": "health_policy",
+    "source_language": "en",
+    "text": "For planned cashless hospitalisation at an empanelled network hospital: submit pre-authorisation request at the hospital TPA desk at least 48 hours prior to admission. Initial TPA decision is issued within 2 hours for planned cases and within 30 minutes for emergency admissions. For emergency admissions without prior notice, submit cashless request within 24 hours of admission. At discharge, the insurer settles approved medical expenses directly with the hospital."
+  },
+  {
+    "doc_id": "DOC-HLT-PREAUTH-02",
+    "clause": "HLT-PREAUTH-02",
+    "title": "Health Claim Status & Reimbursement Turnaround",
+    "category": "health_policy",
+    "source_language": "en",
+    "text": "Standard reimbursement health claims are scrutinized within 7 working days of receiving all original discharge summaries, itemized hospital bills, diagnostic reports, and payment receipts. Pre-authorisation queries from the hospital TPA desk are flagged as query_pending until treating doctor clinical notes are uploaded."
+  },
+  {
+    "doc_id": "DOC-HLT-EXCL-01",
+    "clause": "HLT-EXCL-01",
+    "title": "Health Policy Waiting Periods & Exclusions",
+    "category": "exclusions",
+    "source_language": "en",
+    "text": "Health policy exclusions and waiting periods: (1) Initial 30-day waiting period except accidental injuries. (2) 24-month waiting period for specified procedures such as cataract, hernia, joint replacement, and stone surgery. (3) 36-month waiting period for Pre-Existing Diseases (PED). (4) Cosmetic surgery, non-medical consumables unless covered, and self-inflicted injuries are excluded."
+  },
+  {
+    "doc_id": "DOC-CLM-SOP-01",
+    "clause": "CLM-SOP-01",
+    "title": "First Notice of Loss (FNOL) Registration SOP",
+    "category": "claim_sop",
+    "source_language": "en",
+    "text": "When registering a motor accident FNOL: verify identity using policy number and year of birth or OTP; verify policy status is active; collect incident date, location/city, incident type, and damage description; check for duplicate claims on the same policy and date; propose claim details and read them back for caller confirmation before creating the claim and booking a surveyor slot."
+  },
+  {
+    "doc_id": "DOC-DOC-CHK-01",
+    "clause": "DOC-CHK-01",
+    "title": "Claim Documents Checklist (Motor & Health)",
+    "category": "documents",
+    "source_language": "en",
+    "text": "Motor claim documents checklist: signed claim form, copy of RC book, valid Driving Licence of the driver, policy schedule copy, workshop repair estimate, and Police FIR copy (mandatory for theft, fire, or third-party bodily injury). Health claim documents checklist: photo ID, health card/policy number, doctor admission advice, indoor case papers, final itemized bill, payment receipts, and diagnostic reports."
+  },
+  {
+    "doc_id": "DOC-REN-GRACE-01",
+    "clause": "REN-GRACE-01",
+    "title": "Policy Renewal Grace Period & Break-in Rules",
+    "category": "renewal",
+    "source_language": "en",
+    "text": "A 30-day grace period is allowed after expiry to retain accumulated No-Claim Bonus (NCB). Critical rule: no own-damage or health claim is payable for any incident occurring while a policy is in lapsed or break-in status. Renewal of a lapsed motor or two-wheeler policy requires a break-in self/surveyor vehicle inspection (fee INR 250 for two-wheelers, INR 500 for four-wheelers) before coverage resumes."
+  },
+  {
+    "doc_id": "DOC-REN-NCB-02",
+    "clause": "REN-NCB-02",
+    "title": "No-Claim Bonus (NCB) Slab & Transfer Rules",
+    "category": "renewal",
+    "source_language": "en",
+    "text": "No-Claim Bonus (NCB) discount slabs on Own-Damage premium: 20% after 1 claim-free year, 25% after 2 years, 35% after 3 years, 45% after 4 years, and 50% after 5 or more consecutive claim-free years. Any paid OD claim resets NCB to 0% at next renewal unless NCB Protect add-on is active. NCB remains transferable within 90 days of policy expiry."
+  },
+  {
+    "doc_id": "DOC-ESC-POL-01",
+    "clause": "ESC-POL-01",
+    "title": "Escalation & Grievance Redressal Policy",
+    "category": "grievance",
+    "source_language": "en",
+    "text": "Immediate human escalation is mandatory when: (a) caller mentions bodily injury, hospitalisation emergency, or police custody; (b) caller expresses anger, repeated frustration, or explicitly asks for a human supervisor; (c) estimated claim exceeds INR 1,00,000 approval limit; (d) legal notice, Ombudsman, or fraud allegation arises; (e) 3 failed verification or speech clarification attempts occur."
+  },
+  {
+    "doc_id": "DOC-FAQ-01",
+    "clause": "FAQ-01",
+    "title": "24x7 Claims Helpline & Cashless Garage FAQ",
+    "category": "faq",
+    "source_language": "en",
+    "text": "Customers can intimate motor and health claims 24x7 including Sundays and public holidays. Cashless repair is available at 6,500+ network workshops; non-network garages are settled via reimbursement within 7 working days after document verification. Roadside assistance (towing up to 50 km) is included for policyholders with RSA add-on."
+  },
+  {
+    "doc_id": "DOC-TKT-HIST-01",
+    "clause": "TKT-HIST-01",
+    "title": "Past Ticket: Waterlogged Engine Claim in Ahmedabad",
+    "category": "past_ticket",
+    "source_language": "en",
+    "text": "Ticket #TKT-4410 (Ahmedabad): Customer vehicle stalled in flooded underpass; water entered air intake causing hydrostatic lock. Because customer had Engine Protection add-on (MOT-ADD-02) and did not restart the car, engine overhaul claim of INR 64,000 was approved."
+  },
+  {
+    "doc_id": "DOC-TKT-HIST-02",
+    "clause": "TKT-HIST-02",
+    "title": "Past Ticket: Zero-Dep Bumper Replacement Claim",
+    "category": "past_ticket",
+    "source_language": "en",
+    "text": "Ticket #TKT-4418 (Surat): Rear bumper and tail-lamp cracked in traffic collision. Customer held Zero Depreciation add-on (MOT-ADD-01); 50% plastic depreciation was waived and only compulsory deductible of INR 1,000 was charged."
+  },
+  {
+    "doc_id": "DOC-TKT-HIST-03",
+    "clause": "TKT-HIST-03",
+    "title": "Past Ticket: Cashless Pre-Auth Query at Pune Hospital",
+    "category": "past_ticket",
+    "source_language": "en",
+    "text": "Ticket #TKT-4425 (Pune): Cashless pre-authorisation delayed due to missing first consultation prescription. Once TPA desk uploaded indoor case notes, approval was issued in 45 minutes under HLT-CASH-01."
+  },
+  {
+    "doc_id": "DOC-TKT-HIST-04",
+    "clause": "TKT-HIST-04",
+    "title": "Past Ticket: Lapsed Two-Wheeler Break-in Renewal",
+    "category": "past_ticket",
+    "source_language": "en",
+    "text": "Ticket #TKT-4432 (Rajkot): Two-wheeler policy expired 18 days prior. Claim for skid accident was declined under REN-GRACE-01 because policy was in lapsed state; customer completed video break-in inspection and retained 20% NCB."
+  },
+  {
+    "doc_id": "DOC-TKT-HIST-05",
+    "clause": "TKT-HIST-05",
+    "title": "Past Ticket: High-Value Highway Accident Escalation",
+    "category": "past_ticket",
+    "source_language": "en",
+    "text": "Ticket #TKT-4440 (Vadodara): Estimate exceeded INR 1,45,000 after front chassis damage. System marked claim pending_approval and triggered warm handoff to senior motor assessor per ESC-POL-01."
+  },
+  {
+    "doc_id": "DOC-TKT-HIST-06",
+    "clause": "TKT-HIST-06",
+    "title": "Past Ticket: Duplicate FNOL Attempt Blocked",
+    "category": "past_ticket",
+    "source_language": "en",
+    "text": "Ticket #TKT-4447 (Jaipur): Caller re-dialed to check status and agent nearly opened a second FNOL for same accident date. Duplicate-claim guardrail flagged existing CLM-2026-8801 and prevented double registration."
+  },
+  {
+    "doc_id": "DOC-TKT-HIST-07",
+    "clause": "TKT-HIST-07",
+    "title": "Past Ticket: Surveyor Slot Rescheduled in Surat",
+    "category": "past_ticket",
+    "source_language": "en",
+    "text": "Ticket #TKT-4453 (Surat): Customer shifted workshop inspection from morning to afternoon 15:00-17:00 slot with 5 hours notice under MOT-SURV-01; updated SMS confirmation delivered."
+  },
+  {
+    "doc_id": "DOC-TKT-HIST-08",
+    "clause": "TKT-HIST-08",
+    "title": "Past Ticket: Phone Number Endorsement Request",
+    "category": "past_ticket",
+    "source_language": "en",
+    "text": "Ticket #TKT-4461 (Ahmedabad): Caller updated registered mobile number after DOB verification and two-phase read-back confirmation. Masked audit entry logged."
+  },
+  {
+    "doc_id": "DOC-TKT-HIST-09",
+    "clause": "TKT-HIST-09",
+    "title": "Past Ticket: Emergency Dengue Admission Cashless",
+    "category": "past_ticket",
+    "source_language": "en",
+    "text": "Ticket #TKT-4470 (Pune): Midnight emergency dengue admission. Family notified TPA within 12 hours; emergency cashless deposit letter approved in 28 minutes."
+  },
+  {
+    "doc_id": "DOC-TKT-HIST-10",
+    "clause": "TKT-HIST-10",
+    "title": "Past Ticket: NCB Retention Certificate Issue",
+    "category": "past_ticket",
+    "source_language": "en",
+    "text": "Ticket #TKT-4482 (Jaipur): Customer sold old car and transferred 35% NCB within 60 days using NCB Retention Certificate under REN-NCB-02."
+  }
+]
